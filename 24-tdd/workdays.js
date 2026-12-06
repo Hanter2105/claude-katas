@@ -1,5 +1,9 @@
-// Zählt die Werktage (Mo–Fr) nach heute bis einschließlich `date`.
-export function workdaysUntil(date) {
+// Zählt die Werktage (Mo–Fr, ohne Feiertage) nach heute bis einschließlich `date`.
+// `holidays`: Liste von Date-Objekten; nur der Kalendertag zählt, nicht die Uhrzeit.
+export function workdaysUntil(date, holidays = []) {
+  const dayKey = (d) => `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+  const holidayKeys = new Set(holidays.map(dayKey));
+
   const day = new Date();
   day.setHours(0, 0, 0, 0);
   const target = new Date(date);
@@ -9,7 +13,8 @@ export function workdaysUntil(date) {
   while (day < target) {
     day.setDate(day.getDate() + 1);
     const weekday = day.getDay();
-    if (weekday !== 0 && weekday !== 6) count++;
+    const isWeekend = weekday === 0 || weekday === 6;
+    if (!isWeekend && !holidayKeys.has(dayKey(day))) count++;
   }
   return count;
 }
