@@ -166,7 +166,7 @@ Jeder Rhythmus bekommt eine Vorlage, später einen Claude-Befehl. Tages- und Woc
 4. „Fasse meine Woche zusammen: Entscheidungen, Meetings, offene To-dos.“
 5. „Hilf mir, eine Architektur-Entscheidung zu X auszuarbeiten. Was haben wir früher dazu entschieden?“
 
-### Zusammenfassung in 5 Sätzen (Entwurf, wartet auf Bestätigung)
+### Zusammenfassung in 5 Sätzen (vom Nutzer bestätigt am 2026-12-07)
 
 1. Das Second Brain ist ein privates, lokales Markdown-Repo nur für dich. Es hält vor allem Entscheidungen und Meetings fest (Transkripte als Original) und spiegelt Jira und Confluence nur lesend; Kundendaten bleiben immer draußen, Leistungsdaten von Mitarbeitern erst nach Klärung des Datenschutzes.
 2. Es ist dein ständiger Arbeitspartner, weil es deinen ganzen Kontext kennt: Fragen beantworten, Strategie, Architektur und Personalentscheidungen ausarbeiten und kritisch challengen, 1:1s und Entwicklungsgespräche vorbereiten.
