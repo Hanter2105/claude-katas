@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "deny": [
-      "Edit(./sources/**)",
-      "Read(./people/confidential/**)",
-      "Edit(./people/confidential/**)"
-    ]
-  }
-}
