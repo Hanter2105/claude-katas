@@ -153,6 +153,8 @@ Vorschlag: Welche 3–5 typischen Fragen würdest du dem Second Brain stellen? S
 5. Datenschutz für HR-Daten klären (Datenschutzbeauftragter, People-Team, Betriebsrat).
 6. **Konflikt mit den Regeln dieses Rechners:** Die globale `CLAUDE.md` verbietet Arbeitsdaten und Arbeits-Connectoren auf diesem privaten Rechner. Jira, Confluence, Notion (Arbeit), Meeting-Transkripte und People-Daten gehören deshalb **nicht** hierher. Hier bleibt es ein Übungsprojekt mit ausgedachten Beispielinhalten. Das echte Second Brain gehört auf den Arbeitsrechner.
 
+7. **Recherche-Skill (entschieden 2026-12-07):** vorerst kein eigener Skill. Die Recherche-Regeln (Quelle mit Link, Datum, Grenzen offen nennen, Paywalls vermerken, Tabelle mit Folgerungen) kommen in Schritt 3 als Abschnitt in die `CLAUDE.md` des Second Brain. Für reine Recherche den vorhandenen Skill `deep-research` nutzen. Beim dritten manuellen Durchlauf daraus einen Ingest-Skill bauen, der Recherchen wie Meetings ins Second Brain einarbeitet.
+
 ## 6. Nächster Schritt
 
 Am 2026-12-07 ergänzt: **Recherche 2** in `recherche-2.md`. Sie enthält öffentliche GitHub-Vorlagen (u. a. Hannah Stulbergs Team-OS-Vorlage), Expertenmeinungen, Kritik und 13 Konsequenzen (K-1 bis K-13) für die Struktur. Der Team-OS-Artikel war dabei vollständig lesbar, die Einschränkung in Abschnitt 2 ist damit für diesen Artikel überholt.
