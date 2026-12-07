@@ -145,8 +145,34 @@ Jeder Rhythmus bekommt eine Vorlage, später einen Claude-Befehl. Tages- und Woc
 - Links als normale Markdown-Links (`[Titel](pfad.md)`), nicht `[[Notiz]]`. Sie funktionieren in Obsidian, auf GitHub und in jedem Editor. In Obsidian die Einstellung „Wikilinks verwenden“ ausschalten.
 - Damit der Überblick auch ohne Obsidian da ist, hält `index.md` die Ordnerstruktur und die wichtigsten Notizen aktuell. Claude kann sie auf Nachfrage jederzeit zeigen.
 
-### Frage 8: noch offen
-Vorschlag: Welche 3–5 typischen Fragen würdest du dem Second Brain stellen? Sie dienen später als Testfälle für die Struktur.
+### Frage 8: Welche typischen Fragen und Aufgaben?
+**Antwort (2026-12-07, Sprachnachricht, sinngemäß):** Das Second Brain soll ständiger Arbeitspartner sein, weil es den kompletten Kontext kennt. Nicht nur Fragen beantworten, sondern auch Neues ausarbeiten:
+- Neues ausarbeiten: Architektur, Strategie, Personalentscheidungen
+- Vorbereiten: 1:1s („Was wurde im letzten 1:1 besprochen?“), Entwicklungsgespräche
+- Challengen: Teamstrukturen und Strategie kritisch hinterfragen, Entscheidungen prüfen
+- Zusammenfassen: Wochen-Summary
+- Organisieren: To-dos verwalten, Erinnerungen
+
+**Konsequenzen:**
+- Ergänzt Frage 2: Neben „Fragen stellen“ ist **Ausarbeiten und Sparring** ein Hauptzweck. Das Second Brain braucht deshalb Strategie- und Architektur-Kontext (z. B. `strategy/`) und nicht nur Entscheidungen und Meetings.
+- **Challenge-Modus:** eine Regel bzw. ein Befehl, mit dem Claude bewusst widerspricht, Annahmen prüft und frühere Entscheidungen als Gegenargumente heranzieht.
+- **1:1- und Entwicklungsgespräche** brauchen Notizen pro Person. Für Entwicklungsgespräche gilt die offene Datenschutzfrage aus Frage 4 (Leistungsdaten).
+- **Erinnerungen:** Claude Code meldet sich nicht von selbst. Dafür braucht es geplante Aufgaben (z. B. ein täglicher Check-in zu fester Zeit) oder eine Anbindung an Kalender bzw. Erinnerungen. In Schritt 3 klären.
+
+**Testfälle für die Struktur** (aus der Antwort abgeleitet, Beispielinhalte):
+1. „Bereite mein 1:1 mit Person X vor: Was wurde zuletzt besprochen, was ist offen?“
+2. „Was ist wichtig für das Entwicklungsgespräch mit Person X?“ (nur mit Platzhalterdaten)
+3. „Challenge unsere aktuelle Teamstruktur in Engineering.“
+4. „Fasse meine Woche zusammen: Entscheidungen, Meetings, offene To-dos.“
+5. „Hilf mir, eine Architektur-Entscheidung zu X auszuarbeiten. Was haben wir früher dazu entschieden?“
+
+### Zusammenfassung in 5 Sätzen (Entwurf, wartet auf Bestätigung)
+
+1. Das Second Brain ist ein privates, lokales Markdown-Repo nur für dich. Es hält vor allem Entscheidungen und Meetings fest (Transkripte als Original) und spiegelt Jira und Confluence nur lesend; Kundendaten bleiben immer draußen, Leistungsdaten von Mitarbeitern erst nach Klärung des Datenschutzes.
+2. Es ist dein ständiger Arbeitspartner, weil es deinen ganzen Kontext kennt: Fragen beantworten, Strategie, Architektur und Personalentscheidungen ausarbeiten und kritisch challengen, 1:1s und Entwicklungsgespräche vorbereiten.
+3. Neues kommt jederzeit über einen einzigen Eingang herein, nach jedem Meeting, per Sprachnotiz vom Handy oder als Text, und Claude sortiert es ein und passt die Struktur bei Bedarf an.
+4. Gepflegt wird laufend sowie mit einem täglichen und wöchentlichen Check-in und Check-out, inklusive To-do-Review, Wochen-Summary, Wartungscheck und Erinnerungen.
+5. Du arbeitest vor allem über Claude und nutzt Obsidian optional für den Überblick; Team OS und Company OS docken später nur lesend an, und geteilt wird bewusst und einzeln.
 
 ---
 
