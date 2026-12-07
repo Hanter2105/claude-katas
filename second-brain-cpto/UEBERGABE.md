@@ -155,6 +155,8 @@ Vorschlag: Welche 3–5 typischen Fragen würdest du dem Second Brain stellen? S
 
 ## 6. Nächster Schritt
 
+Am 2026-12-07 ergänzt: **Recherche 2** in `recherche-2.md`. Sie enthält öffentliche GitHub-Vorlagen (u. a. Hannah Stulbergs Team-OS-Vorlage), Expertenmeinungen, Kritik und 13 Konsequenzen (K-1 bis K-13) für die Struktur. Der Team-OS-Artikel war dabei vollständig lesbar, die Einschränkung in Abschnitt 2 ist damit für diesen Artikel überholt.
+
 Interview mit Frage 7 fortsetzen, dann Frage 8 und die Zusammenfassung, danach Schritt 3: Ordnerstruktur plus `index.md`.
 
 Arbeitsentwurf der Struktur aus den bisherigen Antworten. Noch nicht vorgeschlagen und noch nicht bestätigt:
