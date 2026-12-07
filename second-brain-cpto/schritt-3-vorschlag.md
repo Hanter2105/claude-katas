@@ -2,7 +2,7 @@
 
 Stand: 2026-12-07. Grundlage: Interview (bestätigte Zusammenfassung in `UEBERGABE.md`), Recherche 1 und 2 (`recherche-2.md`, Folgerungen K-1 bis K-13). Jede Entscheidung ist in einem Satz begründet.
 
-Status: **Vorschlag, noch nicht freigegeben.**
+Status: **freigegeben am 2026-12-07, gebaut in `brain/`.** Offene Punkte 1 und 2 (Erinnerungen, Sprachnotizen) sind noch nicht entschieden.
 
 ## 1. Ordnerstruktur
 
