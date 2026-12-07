@@ -136,8 +136,14 @@ Jeder Rhythmus bekommt eine Vorlage, später einen Claude-Befehl. Tages- und Woc
 - Teilen geschieht bewusst und einzeln über einen Ausgangsordner (`outbox/`).
 - Company OS und Team OS sind nicht Teil von V1. Die Struktur lässt aber Platz für ihre Updates (z. B. `sources/teams/`).
 
-### Frage 7: Womit schaust du auf die Notizen? (gestellt, unbeantwortet)
-Optionen: nur über Claude (Code, Desktop, Handy-App), Obsidian (Links, Graph-Ansicht; Karpathys Bild „Obsidian ist die IDE“) oder ein Editor (VS Code, Cursor). Davon hängt ab, ob Obsidian-Links (`[[Notiz]]`) oder normale Markdown-Links verwendet werden.
+### Frage 7: Womit schaust du auf die Notizen?
+**Antwort (2026-12-07):** Am liebsten alles über Claude. Für den Überblick über die Ordnerstruktur wahrscheinlich zusätzlich Obsidian, noch nicht endgültig. Folgt der Empfehlung.
+
+**Konsequenzen:**
+- Claude ist der Hauptzugang: Erfassen, Fragen, Check-ins.
+- Obsidian ist optional und nur zum Lesen, Stöbern und für kleine Korrekturen. Die Struktur funktioniert auch ohne Obsidian.
+- Links als normale Markdown-Links (`[Titel](pfad.md)`), nicht `[[Notiz]]`. Sie funktionieren in Obsidian, auf GitHub und in jedem Editor. In Obsidian die Einstellung „Wikilinks verwenden“ ausschalten.
+- Damit der Überblick auch ohne Obsidian da ist, hält `index.md` die Ordnerstruktur und die wichtigsten Notizen aktuell. Claude kann sie auf Nachfrage jederzeit zeigen.
 
 ### Frage 8: noch offen
 Vorschlag: Welche 3–5 typischen Fragen würdest du dem Second Brain stellen? Sie dienen später als Testfälle für die Struktur.
